@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\RoomPlanner5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AEDBD86F-519E-4F5A-B2F7-51E8799C5763}|RoomPlanner5.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\RoomPlanner5\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AEDBD86F-519E-4F5A-B2F7-51E8799C5763}|RoomPlanner5.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEDBD86F-519E-4F5A-B2F7-51E8799C5763}|RoomPlanner5.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_1_res.out||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEDBD86F-519E-4F5A-B2F7-51E8799C5763}|RoomPlanner5.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_example.in||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEDBD86F-519E-4F5A-B2F7-51E8799C5763}|RoomPlanner5.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_1.in||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEDBD86F-519E-4F5A-B2F7-51E8799C5763}|RoomPlanner5.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_5.in||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEDBD86F-519E-4F5A-B2F7-51E8799C5763}|RoomPlanner5.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_4.in||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEDBD86F-519E-4F5A-B2F7-51E8799C5763}|RoomPlanner5.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_3.in||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEDBD86F-519E-4F5A-B2F7-51E8799C5763}|RoomPlanner5.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_2.in||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "level5_1_res.out",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_1_res.out",
+              "RelativeDocumentMoniker": "..\\level5_1_res.out",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_1_res.out",
+              "RelativeToolTip": "..\\level5_1_res.out",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T12:40:46.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "level5_example.in",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_example.in",
+              "RelativeDocumentMoniker": "..\\level5_example.in",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_example.in",
+              "RelativeToolTip": "..\\level5_example.in",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T12:30:50.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "level5_5.in",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_5.in",
+              "RelativeDocumentMoniker": "..\\level5_5.in",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_5.in",
+              "RelativeToolTip": "..\\level5_5.in",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAGAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T12:03:32.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "level5_4.in",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_4.in",
+              "RelativeDocumentMoniker": "..\\level5_4.in",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_4.in",
+              "RelativeToolTip": "..\\level5_4.in",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T12:03:15.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "level5_3.in",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_3.in",
+              "RelativeDocumentMoniker": "..\\level5_3.in",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_3.in",
+              "RelativeToolTip": "..\\level5_3.in",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T12:03:08.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "level5_2.in",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_2.in",
+              "RelativeDocumentMoniker": "..\\level5_2.in",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_2.in",
+              "RelativeToolTip": "..\\level5_2.in",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T12:03:07.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "level5_1.in",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_1.in",
+              "RelativeDocumentMoniker": "..\\level5_1.in",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\level5_1.in",
+              "RelativeToolTip": "..\\level5_1.in",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T12:03:01.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\RoomPlanner5\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level5\\RoomPlanner5\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T11:55:01.406Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

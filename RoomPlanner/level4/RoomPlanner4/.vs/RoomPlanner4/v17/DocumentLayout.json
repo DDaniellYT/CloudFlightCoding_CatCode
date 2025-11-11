@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\RoomPlanner4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7BC7B9C-93B6-4B7F-9145-6B0D5AECC7D7}|RoomPlanner4.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\RoomPlanner4\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B7BC7B9C-93B6-4B7F-9145-6B0D5AECC7D7}|RoomPlanner4.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7BC7B9C-93B6-4B7F-9145-6B0D5AECC7D7}|RoomPlanner4.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_1_res.out||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7BC7B9C-93B6-4B7F-9145-6B0D5AECC7D7}|RoomPlanner4.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_example.out||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7BC7B9C-93B6-4B7F-9145-6B0D5AECC7D7}|RoomPlanner4.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_example.in||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7BC7B9C-93B6-4B7F-9145-6B0D5AECC7D7}|RoomPlanner4.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_1.in||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7BC7B9C-93B6-4B7F-9145-6B0D5AECC7D7}|RoomPlanner4.vcxproj|D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\visualizer.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "level4_example.out",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_example.out",
+              "RelativeDocumentMoniker": "..\\level4_example.out",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_example.out",
+              "RelativeToolTip": "..\\level4_example.out",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T11:48:47.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "level4_1_res.out",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_1_res.out",
+              "RelativeDocumentMoniker": "..\\level4_1_res.out",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_1_res.out",
+              "RelativeToolTip": "..\\level4_1_res.out",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T11:14:53.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "level4_example.in",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_example.in",
+              "RelativeDocumentMoniker": "..\\level4_example.in",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_example.in",
+              "RelativeToolTip": "..\\level4_example.in",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T11:14:34.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "visualizer.html",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\visualizer.html",
+              "RelativeDocumentMoniker": "..\\visualizer.html",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\visualizer.html",
+              "RelativeToolTip": "..\\visualizer.html",
+              "ViewState": "AgIAAK0BAAAAAAAAAAAAAEEBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-11T11:11:54.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "level4_1.in",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_1.in",
+              "RelativeDocumentMoniker": "..\\level4_1.in",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\level4_1.in",
+              "RelativeToolTip": "..\\level4_1.in",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T11:05:36.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\RoomPlanner4\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "D:\\Software\\CloudFlightCoding_Practice\\RoomPlanner\\level4\\RoomPlanner4\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T11:03:27.802Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿  main.cpp
+D:\Software\CloudFlightCoding_Practice\RoomPlanner\level5\RoomPlanner5\main.cpp(56,53): warning C4101: 'e': unreferenced local variable
+D:\Software\CloudFlightCoding_Practice\RoomPlanner\level5\RoomPlanner5\main.cpp(81,53): warning C4101: 'e': unreferenced local variable
+  RoomPlanner5.vcxproj -> D:\Software\CloudFlightCoding_Practice\RoomPlanner\level5\RoomPlanner5\x64\Debug\RoomPlanner5.exe
